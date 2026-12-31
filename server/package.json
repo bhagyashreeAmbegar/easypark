@@ -1,0 +1,2 @@
+{"name":"easypark-server","type":"module","scripts":{"dev":"node --env-file=.env --watch src/server.js","seed":"node --env-file=.env seed/seed.js","test":"node --env-file=.env --test tests/api.test.js"},
+"dependencies":{"bcryptjs":"^2.4.3","express":"^5.1.0","jsonwebtoken":"^9.0.2","mongoose":"^8.9.0"},"devDependencies":{"supertest":"^7.0.0"}}
